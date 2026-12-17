@@ -1,4 +1,4 @@
-# Stock-Market-Data-Analysis-PowerBI
+# Stock Market Data Analysis & Price Trend Evaluation
 An interactive Power BI project analysing stock price movements, trading volume, trade count, and shareholding patterns using three months of stock market data.
 # Stock Market Data Analysis & Price Trend Evaluation
 
