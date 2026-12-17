@@ -1,6 +1,5 @@
 # Stock Market Data Analysis & Price Trend Evaluation
 An interactive Power BI project analysing stock price movements, trading volume, trade count, and shareholding patterns using three months of stock market data.
-# Stock Market Data Analysis & Price Trend Evaluation
 
 ## Project Overview
 This project focuses on analysing stock market data over a three-month period using Microsoft Power BI. The objective is to understand stock price movements, trading activity, trading volume, and shareholding patterns through interactive data visualizations.
