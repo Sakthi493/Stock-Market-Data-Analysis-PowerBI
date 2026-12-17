@@ -8,6 +8,13 @@ This project focuses on analysing stock market data over a three-month period us
 
 ![Stock Market Dashboard](Jio%20Stock%20Analysis.png)
 
+
+The analysis includes identifying the highest and lowest stock prices, comparing monthly trading volumes, evaluating the number of trades, and examining promoter and public shareholding patterns.
+
+Power BI DAX measures were used to calculate key performance indicators (KPIs), while interactive charts and weekday slicers were developed to explore stock market data and present meaningful insights.
+
+This project demonstrates practical skills in data analysis, financial data interpretation, DAX calculations, and Power BI dashboard development.
+
 ## Tools & Technologies
 - Microsoft Power BI
 - DAX (Data Analysis Expressions)
