@@ -4,6 +4,10 @@ An interactive Power BI project analysing stock price movements, trading volume,
 ## Project Overview
 This project focuses on analysing stock market data over a three-month period using Microsoft Power BI. The objective is to understand stock price movements, trading activity, trading volume, and shareholding patterns through interactive data visualizations.
 
+## Dashboard Preview
+
+![Stock Market Dashboard](Jio%20Stock%20Analysis.png)
+
 ## Tools & Technologies
 - Microsoft Power BI
 - DAX (Data Analysis Expressions)
